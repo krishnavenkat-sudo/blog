@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your next customer won't be a person</title>
+<meta name="description" content="AI agents are about to start buying things for people. Here's what that changes for your business, and why the payment is the part to fix first.">
+<meta property="og:title" content="Your next customer won't be a person">
+<meta property="og:description" content="AI agents are about to start buying things for people. Here's what that changes for your business, and why the payment is the part to fix first.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><a class="name" href="../">Venkat Krishna</a><p>Notes on AI agents, payments and making both work in real companies.</p></header>
+<article>
+<h1>Your next customer won't be a person</h1>
+<p class="date">28 December 2026</p>
+<p>In 2027, more businesses will get a customer who isn't a person. It will be an AI agent, shopping for someone else.</p>
+<p>It won't notice your brand colours or remember your advert. It will ask five suppliers for a quote at the same moment, then compare price, delivery time and whether the payment goes through. If four quotes arrive in a minute and yours arrives on Thursday, you haven't come fifth. You were never in the race.</p>
+<p>Most companies are putting AI on their own side of the counter. Few are getting ready for AI on the other side.</p>
+<h2>What changes when the buyer is software</h2>
+<p>People are forgiving. We chase a late reply, fill in a confusing form twice and pick up the phone when a website fails. An agent will usually just move on. So three things start to matter more:</p>
+<ul>
+<li><strong>Answers a machine can read.</strong> Price, stock, delivery date and return policy need to be plain facts on a page, not "call us for details".</li>
+<li><strong>Speed on the boring work.</strong> The quote, the confirmation and the invoice are now part of the product.</li>
+<li><strong>Payments that behave.</strong> This is the one I worry about.</li>
+</ul>
+<h2>The payment is where it gets serious</h2>
+<p>I spent over a decade delivering card platforms for banks, so I tend to look at the till first.</p>
+<p>When a payment times out, nobody knows straight away whether the customer was charged. Software often does the obvious thing and tries again. I built <a href="https://github.com/krishnavenkat-sudo/My-Projects/tree/main/chargeledger">a small simulation</a> of this. Across 4,000 made-up payments, simply trying again charged 151 people twice. Giving every payment its own ID, so that a repeat is recognised, brought that to zero.</p>
+<p>That was ordinary software following a fixed rule. Now picture the retry being decided by an agent that really wants to finish the job.</p>
+<h2>Who is responsible when it buys the wrong thing?</h2>
+<p>If a stranger uses your card, you can tell your bank it wasn't you. If your own agent books the wrong flight, was it you?</p>
+<p>The rules are starting to answer. Visa's now hold the cardholder responsible for what a registered agent provider does, <a href="https://www.chargeflow.io/blog/ai-agent-chargeback-liability">as if they had made the payment themselves</a>. According to the same analysis, they don't yet set out a separate way to dispute it.</p>
+<p>India is drawing its line in a different place. In September, the chairman of NPCI, which runs UPI, said that AI may recommend a payment, but <a href="https://www.medianama.com/2026/09/223-npci-ai-agents-upi-payments/">approving and settling it must follow fixed rules that can be checked</a>.</p>
+<p>I think we'll need both ideas: a clear owner for every agent, and a hard line between suggesting a payment and making one.</p>
+<h2>What I'd do in the first three months of 2027</h2>
+<ol>
+<li><strong>Ask an AI agent to buy from you.</strong> Watch where it gets stuck. That list is your roadmap.</li>
+<li><strong>Break your own payment on purpose.</strong> Make it time out halfway, then count how many times the customer was charged.</li>
+<li><strong>Set a limit.</strong> Decide how much an agent can spend with you before a person has to confirm.</li>
+<li><strong>Keep the instruction, not just the receipt.</strong> When there's an argument, you'll need to show what the agent was asked to do as well as what it did.</li>
+</ol>
+<h2>What I expect</h2>
+<p>I may be wrong about the timing. But by the end of 2027, I expect "does it work with agents?" to be as normal a question as "does it work on a phone?" became.</p>
+<p>The winners won't need the cleverest AI. They'll have clean information, quick answers and payments that don't break. Your best salesperson in 2027 might be an accurate price list.</p>
+<p><em>I drafted this with AI, as part of an experiment I'm running in public. The opinions, and any mistakes, are mine.</em></p>
+</article>
+<p><a href="../">All posts</a></p>
+<footer><p><a href="https://x.com/VenkatKShriyan">X</a> · <a href="https://www.linkedin.com/in/venkatkrishna-pm">LinkedIn</a> · <a href="https://github.com/krishnavenkat-sudo">GitHub</a> · <a href="https://krishnavenkat-sudo.github.io/">About me</a></p><p>Views are my own.</p></footer>
+</body>
+</html>
